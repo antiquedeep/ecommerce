@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple E-Commerce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>My Shop</h1>
+    <div id="cart">🛒 Cart (<span id="cart-count">0</span>)</div>
+  </header>
+
+  <main class="product-grid">
+    <div class="product">
+      <img src="images/shirt.jpg" alt="Shirt">
+      <h2>Cool Shirt</h2>
+      <p>$20</p>
+      <button onclick="addToCart('Cool Shirt', 20)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="images/shoes.jpg" alt="Shoes">
+      <h2>Running Shoes</h2>
+      <p>$50</p>
+      <button onclick="addToCart('Running Shoes', 50)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="images/watch.jpg" alt="Watch">
+      <h2>Smart Watch</h2>
+      <p>$80</p>
+      <button onclick="addToCart('Smart Watch', 80)">Add to Cart</button>
+    </div>
+  </main>
+
+  <section id="cart-items"></section>
+  <section id="cart-total"></section>
+
+  <script src="script.js"></script>
+</body>
+</html>
